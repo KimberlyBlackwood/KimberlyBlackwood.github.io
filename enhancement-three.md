@@ -1,4 +1,3 @@
-
 ---
 title: Enhancement Three - Databases
 permalink: /enhancement-three/
@@ -22,7 +21,7 @@ enables MongoDB access control with a read-only dashboard account.
 
 ## Documents and Files
 - [Enhancement narrative (PDF)](https://kimberlyblackwood.github.io/enhancement-three-databases/Milestone4_Enhancement3_Databases_Narrative.pdf)
-- [Code, README, tests, and evidence (ZIP)](https://kimberlyblackwood.github.io/enhancement-three-databases/CS340_Enhancement3_Databases_Code.zip)
+- [Code, README, tests, and evidence (ZIP)](https://kimberlyblackwood.github.io/enhancement-three-databases/CS340_Enhancement3_Databases.zip)
 - [Browse the repository folder](https://github.com/KimberlyBlackwood/KimberlyBlackwood.github.io/tree/main/enhancement-three-databases)
 
 ## What Is in the ZIP
@@ -34,6 +33,4 @@ enables MongoDB access control with a read-only dashboard account.
 - Data: the dataset as downloaded
 
 [Return to the ePortfolio home page](https://kimberlyblackwood.github.io/)
-
-
 
