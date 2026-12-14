@@ -53,5 +53,3 @@ I am entering the field with a practical background in healthcare and a foundati
 
 [Return to the ePortfolio home page](https://kimberlyblackwood.github.io/)
 
-
-
