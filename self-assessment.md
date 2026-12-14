@@ -1,9 +1,9 @@
 ------
 title: Professional Self-Assessment
-permalink: /self-assessment-document/
+permalink: /self-assessment/
 ---
 
-[Home](https://kimberlyblackwood.github.io/) | [Code Review](https://kimberlyblackwood.github.io/code-review/) | [Enhancement One](https://kimberlyblackwood.github.io/enhancement-one/) | [Enhancement Two](https://kimberlyblackwood.github.io/enhancement-two/) | [Enhancement Three](https://kimberlyblackwood.github.io/enhancement-three/) | [Self-Assessment](https://kimberlyblackwood.github.io/self-assessment-document/) 
+[Home](https://kimberlyblackwood.github.io/) | [Code Review](https://kimberlyblackwood.github.io/code-review/) | [Enhancement One](https://kimberlyblackwood.github.io/enhancement-one/) | [Enhancement Two](https://kimberlyblackwood.github.io/enhancement-two/) | [Enhancement Three](https://kimberlyblackwood.github.io/enhancement-three/) | [Self-Assessment](https://kimberlyblackwood.github.io/self-assessment/) 
 
 # Professional Self-Assessment
 
