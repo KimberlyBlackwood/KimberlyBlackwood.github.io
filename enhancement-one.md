@@ -1,9 +1,9 @@
----
+--
 title: Enhancement One - Software Design and Engineering
 permalink: /enhancement-one/
 ---
 
-[Home](https://kimberlyblackwood.github.io/) | [Code Review](https://kimberlyblackwood.github.io/code-review/) | [Enhancement One](https://kimberlyblackwood.github.io/enhancement-one/) | [Enhancement Two](https://kimberlyblackwood.github.io/enhancement-two/) | [Enhancement Three](https://kimberlyblackwood.github.io/enhancement-three/) | [Self-Assessment](https://kimberlyblackwood.github.io/self-assessment/) | [AI Use](https://kimberlyblackwood.github.io/ai-use/)
+[Home](https://kimberlyblackwood.github.io/) | [Code Review](https://kimberlyblackwood.github.io/code-review/) | [Enhancement One](https://kimberlyblackwood.github.io/enhancement-one/) | [Enhancement Two](https://kimberlyblackwood.github.io/enhancement-two/) | [Enhancement Three](https://kimberlyblackwood.github.io/enhancement-three/) | [Self-Assessment](https://kimberlyblackwood.github.io/self-assessment/)
 
 # Enhancement One: Software Design and Engineering
 
@@ -32,4 +32,3 @@ database integration testing.
 - Evidence: screenshots and test results
 
 [Return to the ePortfolio home page](https://kimberlyblackwood.github.io/)
-
